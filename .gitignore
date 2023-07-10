@@ -2,3 +2,5 @@
 __pycache__/
 venv/
 orders_session.session
+config.bat
+node_modules

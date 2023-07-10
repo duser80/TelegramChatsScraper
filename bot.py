@@ -1,3 +1,4 @@
+import utils.session
 from telethon import TelegramClient, events
 from config import DESTINATION, API_ID, API_HASH, SESSION, CHATS, KEY_WORDS
 
